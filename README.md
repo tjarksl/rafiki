@@ -1,0 +1,26 @@
+
+# rafiki
+
+<!-- badges: start -->
+<!-- badges: end -->
+
+The goal of rafiki is to ...
+
+## Installation
+
+You can install the development version of rafiki from [GitHub](https://github.com/) with:
+
+``` r
+# install.packages("pak")
+pak::pak("tjarksl/rafiki")
+```
+
+## Example
+
+This is a basic example which shows you how to solve a common problem:
+
+``` r
+library(rafiki)
+## basic example code
+```
+
